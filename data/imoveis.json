@@ -1,5 +1,49 @@
 [
   {
+    "id": "haras-saire-6ha",
+    "titulo": "Haras completo com pista de vaquejada",
+    "tipo": "Haras",
+    "status": "disponivel",
+    "destaque": true,
+    "cidade": "Sairé",
+    "local": "Sairé - PE, a 8 km da BR-232",
+    "area": "6 hectares",
+    "preco": 2500000,
+    "caracteristicas": [
+      "Todo cercado, pasto tifton",
+      "2 açudes e 1 nascente de água doce",
+      "5 piquetes com baias, água encanada e boia automática",
+      "Pavilhão com 6 baias oficiais",
+      "Farmácia com laboratório para transferência de embrião equino",
+      "Pista de vaquejada com área de churrasco",
+      "Área gourmet coberta e 2 suítes de apoio",
+      "Energia trifásica e sistema de câmeras",
+      "Área de banho para animais"
+    ],
+    "descricao": "Haras de 6 hectares em Sairé, a 8 km da BR-232, estruturado para reprodução equina. Todo cercado com pasto tifton, 2 açudes e 1 nascente de água doce, 5 piquetes com baias e água automatizada, pavilhão com 6 baias oficiais e farmácia com laboratório para transferência de embrião. Tem pista de vaquejada com churrasqueira, área gourmet coberta, 2 suítes de apoio, área de banho para os animais, energia trifásica e câmeras.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/haras-saire-6ha/foto-01.jpg",
+      "media/haras-saire-6ha/foto-02.jpg",
+      "media/haras-saire-6ha/foto-03.jpg",
+      "media/haras-saire-6ha/foto-04.jpg",
+      "media/haras-saire-6ha/foto-05.jpg",
+      "media/haras-saire-6ha/foto-06.jpg",
+      "media/haras-saire-6ha/foto-07.jpg",
+      "media/haras-saire-6ha/foto-08.jpg",
+      "media/haras-saire-6ha/foto-09.jpg",
+      "media/haras-saire-6ha/foto-10.jpg",
+      "media/haras-saire-6ha/foto-11.jpg",
+      "media/haras-saire-6ha/foto-12.jpg",
+      "media/haras-saire-6ha/foto-13.jpg"
+    ],
+    "videos": [
+      "media/haras-saire-6ha/video-01.mp4"
+    ],
+    "criadoEm": "2026-11-28"
+  },
+  {
     "id": "terreno-saire-2ha-campo",
     "titulo": "Terreno de 2 hectares em Sairé",
     "tipo": "Terreno",
