@@ -1,5 +1,34 @@
 [
   {
+    "id": "terreno-saire-2ha-campo",
+    "titulo": "Terreno de 2 hectares em Sairé",
+    "tipo": "Terreno",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Sairé",
+    "local": "Sairé - PE",
+    "area": "2 hectares",
+    "preco": null,
+    "caracteristicas": [
+      "Campo aberto",
+      "Vista para os morros"
+    ],
+    "descricao": "Dois hectares de campo aberto em Sairé, com árvores e vista para os morros.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/terreno-saire-2ha-campo/foto-01.jpg",
+      "media/terreno-saire-2ha-campo/foto-02.jpg",
+      "media/terreno-saire-2ha-campo/foto-03.jpg",
+      "media/terreno-saire-2ha-campo/foto-04.jpg",
+      "media/terreno-saire-2ha-campo/foto-05.jpg"
+    ],
+    "videos": [
+      "media/terreno-saire-2ha-campo/video-01.mp4"
+    ],
+    "criadoEm": "2026-11-28"
+  },
+  {
     "id": "sitio-saire-33ha-braco-de-agua",
     "titulo": "Fazenda de 33 hectares com braço de água",
     "tipo": "Fazenda",
