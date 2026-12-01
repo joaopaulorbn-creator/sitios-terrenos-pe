@@ -1,5 +1,45 @@
 [
   {
+    "id": "sitio-saire-1ha-acude-pomar",
+    "titulo": "Sítio com açude, casa grande e pomar",
+    "tipo": "Sítio",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Sairé",
+    "local": "Sairé - PE, a 2 km da pista",
+    "area": "1 hectare",
+    "preco": null,
+    "caracteristicas": [
+      "Casa grande com 2 quartos e varanda",
+      "Churrasqueira",
+      "Cisterna",
+      "Açude",
+      "Pomar: laranja, jambo roxo e rosa, jaca, maracujá, siriguela, caju e outras",
+      "Registrado, com ITR e escritura particular",
+      "A 2 km da pista"
+    ],
+    "descricao": "Sítio de 1 hectare em Sairé, a 2 km da pista. Casa grande com 2 quartos, varanda ampla e churrasqueira, cisterna, açude e pomar com laranja, jambo, jaca, maracujá, siriguela, caju e outras frutas. Registrado, com ITR e escritura particular.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/sitio-saire-1ha-acude-pomar/foto-01.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-02.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-03.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-04.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-05.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-06.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-07.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-08.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-09.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-10.jpg",
+      "media/sitio-saire-1ha-acude-pomar/foto-11.jpg"
+    ],
+    "videos": [
+      "media/sitio-saire-1ha-acude-pomar/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-01"
+  },
+  {
     "id": "chacara-bezerros-2ha",
     "titulo": "Chácara com piscina e 2 casas em Bezerros",
     "tipo": "Chácara",
