@@ -1,5 +1,45 @@
 [
   {
+    "id": "chacara-bezerros-2ha",
+    "titulo": "Chácara com piscina e 2 casas em Bezerros",
+    "tipo": "Chácara",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Bezerros",
+    "local": "A 1,1 km da cidade de Bezerros - PE",
+    "area": "2 hectares",
+    "preco": 550000,
+    "caracteristicas": [
+      "2 casas com varanda",
+      "Área de lazer coberta com churrasqueira, sinuca e balcão",
+      "Piscina",
+      "Cocheira",
+      "5 cisternas",
+      "Muitas fruteiras (caju, acerola, pinha, manga)",
+      "A 1,1 km da cidade",
+      "Negocia, aceita troca e faz rolo"
+    ],
+    "descricao": "Chácara de 2 hectares a 1,1 km de Bezerros, com 2 casas, área de lazer coberta com churrasqueira e sinuca, piscina, cocheira, 5 cisternas e muitas fruteiras. Negocia, aceita troca e faz rolo.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/chacara-bezerros-2ha/foto-08.jpg",
+      "media/chacara-bezerros-2ha/foto-01.jpg",
+      "media/chacara-bezerros-2ha/foto-02.jpg",
+      "media/chacara-bezerros-2ha/foto-03.jpg",
+      "media/chacara-bezerros-2ha/foto-04.jpg",
+      "media/chacara-bezerros-2ha/foto-05.jpg",
+      "media/chacara-bezerros-2ha/foto-06.jpg",
+      "media/chacara-bezerros-2ha/foto-07.jpg",
+      "media/chacara-bezerros-2ha/foto-09.jpg",
+      "media/chacara-bezerros-2ha/foto-10.jpg"
+    ],
+    "videos": [
+      "media/chacara-bezerros-2ha/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-01"
+  },
+  {
     "id": "chacara-saire-2-5ha",
     "titulo": "Chácara completa com society e vista pro vale",
     "tipo": "Chácara",
