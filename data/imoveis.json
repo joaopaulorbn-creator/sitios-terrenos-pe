@@ -1,5 +1,45 @@
 [
   {
+    "id": "sitio-saire-7-5ha-pasto",
+    "titulo": "Sítio de 7,5 ha com pasto, casa e cocheira",
+    "tipo": "Sítio",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Sairé",
+    "local": "Sairé - PE, a 3,5 km da pista",
+    "area": "7,5 hectares",
+    "preco": null,
+    "caracteristicas": [
+      "Pasto pronto pra gado",
+      "Casa pronta pra morar com 2 quartos",
+      "Cocheira pronta",
+      "1 açude e 2 minadores de água",
+      "Caixa d'água grande",
+      "Estrada boa e acesso fácil",
+      "Documentação em dia"
+    ],
+    "descricao": "Sítio de 7,5 hectares em Sairé, a 3,5 km da pista. Pasto formado e pronto pra gado, casa pronta pra morar com 2 quartos e varanda, cocheira, açude, 2 minadores e caixa d'água grande. Estrada boa, acesso fácil e documentação toda certinha.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/sitio-saire-7-5ha-pasto/foto-01.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-02.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-03.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-04.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-05.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-06.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-07.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-08.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-09.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-10.jpg",
+      "media/sitio-saire-7-5ha-pasto/foto-11.jpg"
+    ],
+    "videos": [
+      "media/sitio-saire-7-5ha-pasto/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-03"
+  },
+  {
     "id": "sitio-saire-1ha-acude-pomar",
     "titulo": "Sítio com açude, casa grande e pomar",
     "tipo": "Sítio",
