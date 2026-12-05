@@ -841,17 +841,18 @@
     "destaque": false,
     "cidade": "Amaraji",
     "local": "A 3 km da pista",
-    "area": "10 hectares",
-    "preco": null,
+    "area": "50 hectares",
+    "preco": 1500000,
     "caracteristicas": [
       "3 nascentes de água",
       "Pasto alto, pronto para gado",
       "Mata nativa com trilha",
       "Vista para o paredão de pedra",
       "Clima fresco o ano todo",
-      "Estrada de fácil acesso"
+      "Estrada de fácil acesso",
+      "R$ 30 mil por hectare"
     ],
-    "descricao": "Dez hectares até o pé do morro, com trilha pela mata nativa até a parte mais alta. Um lugar de calma e natureza, para construir sua casa de lazer de fim de semana ou para morar.",
+    "descricao": "Cinquenta hectares em Amaraji, a 3 km da pista, com 3 nascentes, pasto pronto pro gado, mata nativa com trilha até o alto e vista para o paredão de pedra. Clima fresco o ano todo e estrada de fácil acesso. R$ 30 mil por hectare.",
     "maps": "",
     "instagram": "",
     "fotos": [
@@ -873,7 +874,8 @@
       "media/sitio-por-do-sol/foto-16.jpg"
     ],
     "videos": [
-      "media/sitio-por-do-sol/video-01.mp4"
+      "media/sitio-por-do-sol/video-01.mp4",
+      "media/sitio-por-do-sol/video-02.mp4"
     ],
     "criadoEm": "2026-11-06"
   },
