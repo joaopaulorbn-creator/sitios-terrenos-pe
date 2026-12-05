@@ -1,5 +1,52 @@
 [
   {
+    "id": "rancho-excalibur-cha-grande",
+    "titulo": "Rancho Excalibur",
+    "tipo": "Rancho",
+    "status": "disponivel",
+    "destaque": true,
+    "cidade": "Chã Grande",
+    "local": "Chã Grande - PE, a 4 km da pista",
+    "area": "4 hectares",
+    "preco": 1800000,
+    "caracteristicas": [
+      "5 baias prime",
+      "Curral, redondel, brete e cocheira",
+      "Casa de apoio toda pronta, com varanda colonial e quarto amplo",
+      "Deck sobre o açude",
+      "Cacimba de água mineral",
+      "Caixa d'água de 10 mil litros",
+      "Muitas fruteiras",
+      "Meio hectare de capim-açu plantado",
+      "Documentado"
+    ],
+    "descricao": "Rancho de 4 hectares em Chã Grande, a 4 km da pista. Estrutura completa para cavalos com 5 baias prime, curral, redondel, brete e cocheira. Casa de apoio pronta com varanda colonial e quarto amplo, deck sobre o açude, cacimba de água mineral, caixa d'água de 10 mil litros, muitas fruteiras e meio hectare de capim-açu plantado. Tudo documentado.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/rancho-excalibur-cha-grande/foto-01.jpg",
+      "media/rancho-excalibur-cha-grande/foto-02.jpg",
+      "media/rancho-excalibur-cha-grande/foto-03.jpg",
+      "media/rancho-excalibur-cha-grande/foto-04.jpg",
+      "media/rancho-excalibur-cha-grande/foto-05.jpg",
+      "media/rancho-excalibur-cha-grande/foto-06.jpg",
+      "media/rancho-excalibur-cha-grande/foto-07.jpg",
+      "media/rancho-excalibur-cha-grande/foto-08.jpg",
+      "media/rancho-excalibur-cha-grande/foto-09.jpg",
+      "media/rancho-excalibur-cha-grande/foto-10.jpg",
+      "media/rancho-excalibur-cha-grande/foto-11.jpg",
+      "media/rancho-excalibur-cha-grande/foto-12.jpg",
+      "media/rancho-excalibur-cha-grande/foto-13.jpg",
+      "media/rancho-excalibur-cha-grande/foto-14.jpg",
+      "media/rancho-excalibur-cha-grande/foto-15.jpg",
+      "media/rancho-excalibur-cha-grande/foto-16.jpg"
+    ],
+    "videos": [
+      "media/rancho-excalibur-cha-grande/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-05"
+  },
+  {
     "id": "sitio-saire-7-5ha-pasto",
     "titulo": "Sítio de 7,5 ha com pasto, casa e cocheira",
     "tipo": "Sítio",
