@@ -1090,5 +1090,44 @@
       "media/sitio-graviola-1-5ha/video-04.mp4"
     ],
     "criadoEm": "2026-11-02"
+  },
+  {
+    "id": "sitio-saire-12ha-acude",
+    "titulo": "Sítio 12 hectares com açude",
+    "tipo": "Sítio",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Sairé",
+    "local": "A 5 km da cidade de Sairé - PE",
+    "area": "12 hectares",
+    "preco": "R$ 950.000 (negociável)",
+    "caracteristicas": [
+      "Açude",
+      "Casa grande",
+      "Galpão",
+      "Muitas fruteiras",
+      "70% em pasto",
+      "Precisa de reforma",
+      "A 5 km da cidade"
+    ],
+    "descricao": "Doze hectares com açude e vista para o vale, 70% em pasto, casa grande e galpão para reformar do seu jeito e muitas fruteiras. Bom para criar gado e para o lazer com a família.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/sitio-saire-12ha-acude/foto-01.jpg",
+      "media/sitio-saire-12ha-acude/foto-02.jpg",
+      "media/sitio-saire-12ha-acude/foto-03.jpg",
+      "media/sitio-saire-12ha-acude/foto-04.jpg",
+      "media/sitio-saire-12ha-acude/foto-05.jpg",
+      "media/sitio-saire-12ha-acude/foto-06.jpg",
+      "media/sitio-saire-12ha-acude/foto-07.jpg",
+      "media/sitio-saire-12ha-acude/foto-08.jpg",
+      "media/sitio-saire-12ha-acude/foto-09.jpg",
+      "media/sitio-saire-12ha-acude/foto-10.jpg"
+    ],
+    "videos": [
+      "media/sitio-saire-12ha-acude/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-07"
   }
 ]
