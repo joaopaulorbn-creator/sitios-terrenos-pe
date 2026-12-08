@@ -363,7 +363,7 @@
     "cidade": "Sairé",
     "local": "A 5 km da cidade de Sairé - PE",
     "area": "6 hectares",
-    "preco": null,
+    "preco": 320000,
     "caracteristicas": [
       "Rio passando na propriedade",
       "5 nascentes de água mineral",
@@ -390,7 +390,8 @@
       "media/sitio-saire-6ha-rio-nascentes/foto-12.jpg"
     ],
     "videos": [
-      "media/sitio-saire-6ha-rio-nascentes/video-01.mp4"
+      "media/sitio-saire-6ha-rio-nascentes/video-01.mp4",
+      "media/sitio-saire-6ha-rio-nascentes/video-02.mp4"
     ],
     "criadoEm": "2026-11-25"
   },
