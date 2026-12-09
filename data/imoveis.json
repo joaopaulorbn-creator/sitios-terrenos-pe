@@ -1104,7 +1104,7 @@
     "cidade": "Sairé",
     "local": "A 5 km da cidade de Sairé - PE",
     "area": "12 hectares",
-    "preco": "R$ 950.000 (negociável)",
+    "preco": 950000,
     "caracteristicas": [
       "Açude",
       "Casa grande",
@@ -1112,7 +1112,8 @@
       "Muitas fruteiras",
       "70% em pasto",
       "Precisa de reforma",
-      "A 5 km da cidade"
+      "A 5 km da cidade",
+      "Preço negociável"
     ],
     "descricao": "Doze hectares com açude e vista para o vale, 70% em pasto, casa grande e galpão para reformar do seu jeito e muitas fruteiras. Bom para criar gado e para o lazer com a família.",
     "maps": "",
