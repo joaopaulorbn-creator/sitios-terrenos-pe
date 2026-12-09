@@ -1133,5 +1133,45 @@
       "media/sitio-saire-12ha-acude/video-01.mp4"
     ],
     "criadoEm": "2026-12-07"
+  },
+  {
+    "id": "fazenda-gravata-mandacaru-22ha",
+    "titulo": "Fazenda 22 hectares com casa sede e açude",
+    "tipo": "Fazenda",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Gravatá",
+    "local": "Mandacaru, Gravatá - PE, a 1 km da PE",
+    "area": "22 hectares",
+    "preco": 2090000,
+    "caracteristicas": [
+      "Toda cercada",
+      "Casa sede com 3 quartos (1 suíte)",
+      "Varanda ampla",
+      "Casa de caseiro",
+      "Baia para gado",
+      "Grande açude",
+      "3 fontes de água",
+      "Terra produtiva",
+      "Documentação 100% regularizada"
+    ],
+    "descricao": "Fazenda de 22 hectares em Mandacaru, Gravatá, a 1 km da PE. Toda cercada, com casa sede aconchegante (sala, cozinha, 3 quartos sendo 1 suíte e varanda ampla), casa de caseiro, baia para gado, grande açude e 3 fontes de água. Terra produtiva e clima ideal para criação de animais e plantio. Documentação 100% regularizada, pronta para transferência.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/fazenda-gravata-mandacaru-22ha/foto-01.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-02.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-03.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-04.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-05.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-06.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-07.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-08.jpg",
+      "media/fazenda-gravata-mandacaru-22ha/foto-09.jpg"
+    ],
+    "videos": [
+      "media/fazenda-gravata-mandacaru-22ha/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-09"
   }
 ]
