@@ -1174,5 +1174,49 @@
       "media/fazenda-gravata-mandacaru-22ha/video-01.mp4"
     ],
     "criadoEm": "2026-12-09"
+  },
+  {
+    "id": "sitio-saire-12-5ha-porteira-fechada",
+    "titulo": "Sítio 12,5 hectares porteira fechada",
+    "tipo": "Sítio",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Sairé",
+    "local": "A 700 m da cidade de Sairé - PE",
+    "area": "12,5 hectares",
+    "preco": 950000,
+    "caracteristicas": [
+      "Porteira fechada",
+      "10 cabeças de gado",
+      "2 éguas",
+      "Gansos, galinhas e patos",
+      "Açude grande",
+      "4 olhos d'água",
+      "Água em abundância",
+      "2 casas",
+      "Cocheira",
+      "Energia monofásica",
+      "Documentação em dia (matrícula, escritura, INCRA, ITR)",
+      "A 700 m da cidade"
+    ],
+    "descricao": "Sítio de 12,5 hectares porteira fechada, a 700 m da cidade de Sairé. Vai com 10 cabeças de gado, 2 éguas, gansos, galinhas e patos. Açude grande, 4 olhos d'água e água em abundância. 2 casas, cocheira e energia monofásica. Documentação toda em dia: matrícula, escritura, INCRA e ITR.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-01.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-02.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-03.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-04.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-05.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-06.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-07.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-08.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-09.jpg",
+      "media/sitio-saire-12-5ha-porteira-fechada/foto-10.jpg"
+    ],
+    "videos": [
+      "media/sitio-saire-12-5ha-porteira-fechada/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-10"
   }
 ]
