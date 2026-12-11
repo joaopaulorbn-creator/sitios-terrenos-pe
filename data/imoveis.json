@@ -1218,5 +1218,47 @@
       "media/sitio-saire-12-5ha-porteira-fechada/video-01.mp4"
     ],
     "criadoEm": "2026-12-10"
+  },
+  {
+    "id": "sitio-saire-10ha-12-olhos-dagua",
+    "titulo": "Sítio 10 hectares com 12 olhos d'água",
+    "tipo": "Sítio",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Sairé",
+    "local": "A 4 km da pista, Sairé - PE",
+    "area": "10 hectares",
+    "preco": 1100000,
+    "caracteristicas": [
+      "12 olhos d'água",
+      "Água o ano inteiro",
+      "Energia trifásica",
+      "2 casas de apoio",
+      "Escriturado",
+      "A 4 km da pista",
+      "R$ 110 mil por hectare"
+    ],
+    "descricao": "Sítio de 10 hectares em Sairé, a 4 km da pista, com 12 olhos d'água e água o ano inteiro. Energia trifásica, pronta para irrigação e bomba, e 2 casas de apoio. Tudo escriturado.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-01.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-02.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-03.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-04.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-05.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-06.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-07.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-08.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-09.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-10.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-11.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-12.jpg",
+      "media/sitio-saire-10ha-12-olhos-dagua/foto-13.jpg"
+    ],
+    "videos": [
+      "media/sitio-saire-10ha-12-olhos-dagua/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-11"
   }
 ]
