@@ -1290,5 +1290,52 @@
       "media/sitio-saire-3ha-acude/video-01.mp4"
     ],
     "criadoEm": "2026-12-12"
+  },
+  {
+    "id": "fazenda-saire-60ha-confinamento",
+    "titulo": "Fazenda 60 hectares com confinamento",
+    "tipo": "Fazenda",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Sairé",
+    "local": "A 5 km da cidade de Sairé e 6 km da BR-232",
+    "area": "60 hectares",
+    "preco": 6000000,
+    "caracteristicas": [
+      "Confinamento projetado para 500 cabeças",
+      "Centro de manejo com tronco",
+      "Capineira de 10 ha (BRS capim-açu)",
+      "6 ha irrigados com sistema automatizado e fertirrigação",
+      "2 poços artesianos (3.000 L/h e 1.800 L/h)",
+      "2 reservatórios grandes e 3 menores",
+      "Rede elétrica e de água enterrada",
+      "Pastagens cercadas",
+      "Documentada e regularizada"
+    ],
+    "descricao": "Fazenda de 60 hectares em Sairé, a 5 km da cidade e 6 km da BR-232. Confinamento projetado para 500 cabeças, centro de manejo, capineira de 10 ha de BRS capim-açu com 6 ha irrigados por sistema automatizado com fertirrigação, 2 poços artesianos com bombas novas e 5 reservatórios que nunca secaram. Rede elétrica e de água enterrada ao longo da estrada principal.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/fazenda-saire-60ha-confinamento/foto-01.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-02.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-03.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-04.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-05.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-06.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-07.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-08.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-09.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-10.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-11.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-12.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-13.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-14.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-15.jpg",
+      "media/fazenda-saire-60ha-confinamento/foto-16.jpg"
+    ],
+    "videos": [
+      "media/fazenda-saire-60ha-confinamento/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-13"
   }
 ]
