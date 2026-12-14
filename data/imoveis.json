@@ -1337,5 +1337,46 @@
       "media/fazenda-saire-60ha-confinamento/video-02.mp4"
     ],
     "criadoEm": "2026-12-13"
+  },
+  {
+    "id": "chacara-cha-grande-4-5ha-piscina",
+    "titulo": "Chácara 4,5 hectares com piscina e açude",
+    "tipo": "Chácara",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Chã Grande",
+    "local": "A 1,5 km da rodovia, Chã Grande - PE",
+    "area": "4,5 hectares",
+    "preco": 1700000,
+    "caracteristicas": [
+      "Casa grande com 3 quartos",
+      "Sala ampla e varanda",
+      "Área de lazer com piscina",
+      "Cocheira",
+      "Pasto pronto para criação de gado",
+      "Açude perene",
+      "Barreiro",
+      "Escritura e documentação ok",
+      "A 1,5 km da rodovia"
+    ],
+    "descricao": "Chácara de 4,5 hectares em Chã Grande, a 1,5 km da rodovia. Casa grande com 3 quartos, sala ampla e varanda, área de lazer com piscina, cocheira, pasto pronto para criação de gado, açude perene e barreiro. Escritura e documentação em dia.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/chacara-cha-grande-4-5ha-piscina/foto-01.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-02.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-03.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-04.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-05.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-06.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-07.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-08.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-09.jpg",
+      "media/chacara-cha-grande-4-5ha-piscina/foto-10.jpg"
+    ],
+    "videos": [
+      "media/chacara-cha-grande-4-5ha-piscina/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-14"
   }
 ]
