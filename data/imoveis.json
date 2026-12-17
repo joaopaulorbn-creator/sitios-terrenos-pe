@@ -1378,5 +1378,51 @@
       "media/chacara-cha-grande-4-5ha-piscina/video-01.mp4"
     ],
     "criadoEm": "2026-12-14"
+  },
+  {
+    "id": "chacara-cha-grande-1ha-area-gourmet",
+    "titulo": "Chácara 1 hectare com casa sede e área gourmet",
+    "tipo": "Chácara",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Chã Grande",
+    "local": "Chã Grande - PE",
+    "area": "1 hectare",
+    "preco": null,
+    "caracteristicas": [
+      "Casa sede grande com 4 quartos (2 suítes)",
+      "Sala ampla e varanda em volta da casa",
+      "Área gourmet com churrasqueira, forno de pizza e bancada",
+      "Poço artesiano",
+      "2 caixas d'água de 2 mil litros",
+      "Galinheiro",
+      "Jaqueira e mangueira",
+      "Escritura particular"
+    ],
+    "descricao": "Chácara de 1 hectare em Chã Grande com casa sede grande (4 quartos, sendo 2 suítes, sala ampla e varanda em volta), área gourmet com churrasqueira, forno de pizza e bancada com vista pro verde, poço artesiano, 2 caixas d'água de 2 mil litros, galinheiro e fruteiras. Escritura particular. Valor sob consulta.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-01.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-02.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-03.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-04.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-05.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-06.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-07.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-08.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-09.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-10.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-11.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-12.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-13.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-14.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-15.jpg",
+      "media/chacara-cha-grande-1ha-area-gourmet/foto-16.jpg"
+    ],
+    "videos": [
+      "media/chacara-cha-grande-1ha-area-gourmet/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-17"
   }
 ]
