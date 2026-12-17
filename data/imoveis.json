@@ -1386,10 +1386,12 @@
     "status": "disponivel",
     "destaque": false,
     "cidade": "Chã Grande",
-    "local": "Chã Grande - PE",
+    "local": "A 4,5 km da cidade de Chã Grande - PE, estrada toda no calçamento",
     "area": "1 hectare",
     "preco": null,
     "caracteristicas": [
+      "Estrada toda no calçamento",
+      "A 4,5 km da cidade",
       "Casa sede grande com 4 quartos (2 suítes)",
       "Sala ampla e varanda em volta da casa",
       "Área gourmet com churrasqueira, forno de pizza e bancada",
@@ -1399,7 +1401,7 @@
       "Jaqueira e mangueira",
       "Escritura particular"
     ],
-    "descricao": "Chácara de 1 hectare em Chã Grande com casa sede grande (4 quartos, sendo 2 suítes, sala ampla e varanda em volta), área gourmet com churrasqueira, forno de pizza e bancada com vista pro verde, poço artesiano, 2 caixas d'água de 2 mil litros, galinheiro e fruteiras. Escritura particular. Valor sob consulta.",
+    "descricao": "Chácara de 1 hectare a 4,5 km da cidade de Chã Grande, com estrada toda no calçamento. Tem casa sede grande (4 quartos, sendo 2 suítes, sala ampla e varanda em volta), área gourmet com churrasqueira, forno de pizza e bancada com vista pro verde, poço artesiano, 2 caixas d'água de 2 mil litros, galinheiro e fruteiras. Escritura particular. Valor sob consulta.",
     "maps": "",
     "instagram": "",
     "fotos": [
