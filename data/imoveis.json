@@ -743,8 +743,9 @@
     "cidade": "Sairé",
     "local": "A 8 km da cidade",
     "area": "2 hectares",
-    "preco": 240000,
+    "preco": 200000,
     "caracteristicas": [
+      "Oferta de fim de ano: de R$ 240 mil por R$ 200 mil",
       "1.000 pés de laranja",
       "Banana, milho e melancia",
       "Água por gravidade, cacimba e açude",
@@ -773,6 +774,7 @@
       "media/sitio-saire-2ha/foto-13.jpg"
     ],
     "videos": [
+      "media/sitio-saire-2ha/video-02.mp4",
       "media/sitio-saire-2ha/video-01.mp4"
     ],
     "criadoEm": "2026-11-17"
@@ -821,9 +823,8 @@
     "cidade": "Chã Grande",
     "local": "Entre Chã Grande e Amaraji, a 1,5 km da PE-71",
     "area": "4,5 hectares",
-    "preco": 200000,
+    "preco": null,
     "caracteristicas": [
-      "Oferta de fim de ano: de R$ 240 mil por R$ 200 mil",
       "Mais de 1.000 pés de graviola",
       "Cerca de R$ 70 mil por safra de graviola",
       "200 pés de banana",
@@ -848,7 +849,6 @@
       "media/sitio-graviola-4-5ha/foto-10.jpg"
     ],
     "videos": [
-      "media/sitio-graviola-4-5ha/video-03.mp4",
       "media/sitio-graviola-4-5ha/video-01.mp4",
       "media/sitio-graviola-4-5ha/video-02.mp4"
     ],
