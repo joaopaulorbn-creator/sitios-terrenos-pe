@@ -1517,5 +1517,48 @@
       "media/sitio-saire-4-5ha-serra-acude/video-01.mp4"
     ],
     "criadoEm": "2026-12-21"
+  },
+  {
+    "id": "fazenda-jaboatao-33ha-barragem",
+    "titulo": "Fazenda de 33 hectares com barragem e 3 casas",
+    "tipo": "Fazenda",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Jaboatão dos Guararapes",
+    "local": "Jaboatão dos Guararapes - PE, perto do Eixo da Integração (Muribeca), a 3 km do bairro, próximo ao Lot. 56",
+    "area": "33 hectares",
+    "preco": null,
+    "caracteristicas": [
+      "Barragem com água corrente o ano todo, com bica",
+      "Casa grande em condições de uso",
+      "Casa do caseiro em condições de uso",
+      "3 casas no total",
+      "Área de lazer com mesas de madeira nobre",
+      "Muitas fruteiras",
+      "Toda cercada",
+      "Acesso bom",
+      "A 3 km do bairro de Muribeca"
+    ],
+    "descricao": "Fazenda de 33 hectares em Jaboatão dos Guararapes, perto da estrada do Eixo da Integração (Muribeca), a 3 km do bairro. Tem barragem com água corrente o ano todo e bica, casa grande e casa do caseiro em condições de uso (3 casas no total), área de lazer com mesas de madeira nobre, muitas fruteiras, toda cercada e com acesso bom.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/fazenda-jaboatao-33ha-barragem/foto-01.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-02.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-03.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-04.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-05.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-06.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-07.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-08.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-09.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-10.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-11.jpg",
+      "media/fazenda-jaboatao-33ha-barragem/foto-12.jpg"
+    ],
+    "videos": [
+      "media/fazenda-jaboatao-33ha-barragem/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-27"
   }
 ]
