@@ -1560,5 +1560,49 @@
       "media/fazenda-jaboatao-33ha-barragem/video-01.mp4"
     ],
     "criadoEm": "2026-12-27"
+  },
+  {
+    "id": "chacara-cha-grande-4ha-paraiso-da-colina",
+    "titulo": "Chácara Paraíso da Colina – 4 hectares, 2 casas mobiliadas e piscina",
+    "tipo": "Chácara",
+    "status": "disponivel",
+    "destaque": false,
+    "cidade": "Chã Grande",
+    "local": "Chã Grande - PE",
+    "area": "4 hectares",
+    "preco": 1300000,
+    "caracteristicas": [
+      "Casa principal com 4 suítes, sala/cozinha e terraço em L",
+      "Segunda casa com 2 quartos (1 suíte master) e grande terraço",
+      "Piscina",
+      "Terraço gourmet com churrasqueira",
+      "Toda mobiliada",
+      "Pomar com mangueiras e laranjeiras",
+      "Coqueiral e jardins",
+      "Vista para as serras"
+    ],
+    "descricao": "Chácara Paraíso da Colina, com 4 hectares em Chã Grande-PE. São duas casas: a principal tem 4 suítes, sala/cozinha integrada e terraço em L com churrasqueira; a segunda, menor, tem 2 quartos (sendo 1 suíte master), grande terraço e piscina. Toda mobiliada, com pomar, coqueiral, jardins bem cuidados e vista para as serras.",
+    "maps": "",
+    "instagram": "",
+    "fotos": [
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-01.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-02.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-03.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-04.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-05.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-06.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-07.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-08.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-09.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-10.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-11.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-12.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-13.jpg",
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/foto-14.jpg"
+    ],
+    "videos": [
+      "media/chacara-cha-grande-4ha-paraiso-da-colina/video-01.mp4"
+    ],
+    "criadoEm": "2026-12-29"
   }
 ]
